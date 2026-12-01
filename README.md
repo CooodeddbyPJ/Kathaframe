@@ -84,4 +84,4 @@ kathaframe/
 
 ## Author
 
-Your Name · Your Course · Your School
+Phol Jamel A. Cardinoza· BSIS · Laguna State Polytechnic University Siniloan Host Campus
